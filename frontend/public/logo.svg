@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="48" viewBox="0 0 120 48">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1890ff"/>
+      <stop offset="100%" style="stop-color:#096dd9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="6" fill="url(#g1)"/>
+  <text x="24" y="30" text-anchor="middle" fill="white" font-size="17" font-weight="bold" font-family="Arial">HT</text>
+  <text x="62" y="28" fill="#303133" font-size="16" font-weight="bold" font-family="Arial,Microsoft YaHei">海泰新能</text>
+  <text x="62" y="42" fill="#909399" font-size="10" font-family="Arial,Microsoft YaHei">Haitai New Energy</text>
+</svg>

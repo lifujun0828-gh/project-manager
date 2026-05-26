@@ -1,0 +1,84 @@
+:root {
+  --primary-color: #1890ff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --info-color: #909399;
+  --sidebar-bg: #304156;
+  --sidebar-width: 220px;
+  --sidebar-collapsed-width: 64px;
+  --navbar-height: 50px;
+  --tagsview-height: 34px;
+  --page-bg: #f0f2f5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #303133;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.el-table th.el-table__cell {
+  background-color: #f5f7fa;
+}
+
+.el-pagination {
+  margin-top: 16px;
+  justify-content: flex-end;
+}
+
+.el-card {
+  margin-bottom: 0;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-form .el-form-item {
+  margin-bottom: 0;
+}
+
+.table-toolbar {
+  margin-bottom: 16px;
+}
+
+.el-dialog .el-form {
+  padding-right: 20px;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  flex-wrap: nowrap;
+}
+
+.action-buttons .el-button + .el-button {
+  margin-left: 0;
+}
+
+.el-table .el-table__cell .cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 4px 0;
+}
